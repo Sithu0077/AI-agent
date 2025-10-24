@@ -1,0 +1,11 @@
+Date,Region,Product,UnitsSold,UnitPrice,MarketingSpend
+2025-01-15,North,Laptop,50,1200,5000
+2025-01-20,South,Mouse,200,25,1000
+2025-02-10,North,Keyboard,150,75,2000
+2025-02-18,West,Laptop,30,1300,4500
+2025-03-05,East,Mouse,180,24,1200
+2025-03-22,South,Laptop,45,1250,5500
+2025-04-11,West,Keyboard,120,80,2200
+2025-04-25,East,Monitor,90,300,3000
+2025-05-19,North,Mouse,250,26,1100
+2025-05-30,South,Monitor,75,310,3200
